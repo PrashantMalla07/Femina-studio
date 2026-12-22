@@ -1,11 +1,10 @@
-import React from 'react';
 import CourseCard from './CourseCard.jsx';
 
 const courses = [
   {
     name: 'Skin Care',
     description: 'Learn essential skin-care techniques and beauty treatments through practical learning.',
-    topics: ['Facial', 'Clean-up', 'Bleaching', 'Waxing'],
+    topics: ['Facial', 'Clean-up', 'Waxing'],
     image: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=82',
   },
   {
